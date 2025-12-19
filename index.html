@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Employee Payroll & Attendance System 2025</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- jsPDF CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+  <div id="particles-js"></div>
+
+  <main id="container" role="main" aria-label="Employee Payroll and Attendance System">
+    <h1> Welcome To Employee Payroll Login System 2025</h1>
+
+    <section id="login-section">
+      <label for="username">Username</label>
+      <input type="text" id="username" autocomplete="username" placeholder="Enter your username" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" autocomplete="current-password" placeholder="Enter your password" required />
+
+      <button id="login-btn" aria-label="Login to the payroll system"><span class="remix-icon"><i
+            class="ri-login-box-fill"></i></span>Login</button>
+      <div id="login-error" class="error" role="alert" style="display:none;"></div>
+    </section>
+
+    <section id="attendance-section" aria-live="polite" style="display:none; flex-direction: column;">
+      <h2>Welcome To Attendance Panel</h2>
+      <div class="btn-group">
+        <button id="scan-in-btn" class="btn-scan" aria-label="Scan thumb to enter office and start working hours"><span
+            class="remix-icon"><i class="ri-fingerprint-fill"></i></span>Scan Thumb to Enter Office (Start
+          Hours)</button>
+        <button id="scan-out-btn" class="btn-scan" aria-label="Scan thumb to leave office and end working hours"><span
+            class="remix-icon"><i class="ri-fingerprint-fill"></i></span>Scan Thumb to Leave Office (End Hours)</button>
+      </div>
+      <div id="status" aria-atomic="true"></div>
+      <div id="salary-info"></div>
+
+      <section id="report-section">
+        <h3><span class="remix-icon"><i class="ri-bar-chart-grouped-line"></i></span>Salary Report Chart</h3>
+        <canvas id="salaryChart" aria-label="Salary report chart" role="img"></canvas>
+      </section>
+
+      <section id="calendar-section">
+        <h3><span class="remix-icon"><i class="ri-calendar-schedule-fill"></i></span>Attendance Calendar</h3>
+        <div id="calendar"></div>
+      </section>
+
+      <section id="export-section">
+        <h3>Export Options</h3>
+        <button id="export-csv-btn" class="btn-export"><span class="remix-icon"><i
+              class="ri-file-pdf-2-fill"></i></span>Export Attendance CSV</button>
+        <button id="export-pdf-btn" class="btn-export"><Span class="remix-icon"><i
+              class="ri-file-pdf-fill"></i></Span>Export Salary PDF</button>
+      </section>
+
+      <button id="logout-btn" aria-label="Logout from the payroll system" class="btn-logout"><span class="remix-icon"><i
+            class="ri-logout-box-fill"></i></span>Logout</button>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="./js/app.js"></script>
+
+</body>
+
+</html>
